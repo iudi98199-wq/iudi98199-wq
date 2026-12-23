@@ -1,0 +1,8 @@
+{
+  "name": "iudi-roblox-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IUDI ROBLOX AI - assistente para criação de projetos Roblox",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

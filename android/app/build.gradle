@@ -1,0 +1,35 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.iudi.robloxai"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.iudi.robloxai"
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+    }
+
+    sourceSets {
+        main.assets.srcDir(layout.buildDirectory.dir("generated/web-assets"))
+    }
+}
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.12.1"
+}
+
+def webAssets = layout.buildDirectory.dir("generated/web-assets")
+tasks.register("copyWebAssets", Sync) {
+    from("../../IUDI_ROBLOX_AI") {
+        include "index.html", "styles.css", "app.js", "assets/**", "biblioteca/**"
+    }
+    into(webAssets.map { it.dir("www") })
+}
+tasks.named("preBuild").configure {
+    dependsOn("copyWebAssets")
+}

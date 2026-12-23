@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# IUDI ROBLOX AI
+
+Versão Android instalável e app web para assistência no desenvolvimento Roblox.
+
+- Código e instruções do servidor: [`IUDI_ROBLOX_AI/`](IUDI_ROBLOX_AI/)
+- Projeto Android: [`android/`](android/)
+- APK de teste: GitHub → Actions → execução de **Build Android APK** → artefato `IUDI-Roblox-AI-APK`
+
+O servidor precisa ser hospedado e configurado com `OPENAI_API_KEY`; a chave não é incluída no APK. Consulte o README do app para configurar o backend e compilar.
